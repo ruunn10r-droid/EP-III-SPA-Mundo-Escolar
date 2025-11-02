@@ -1,0 +1,71 @@
+:root {
+/* Paleta básica */
+--bg: #0f172a; 
+--fg: #e2e8f0; 
+--muted: #94a3b8; 
+--brand: #22d3ee; 
+--accent: #a78bfa; 
+--danger: #ef4444;
+
+
+/* Espaçamentos 8px scale */
+--s-1: 8px; --s-2: 16px; --s-3: 24px; --s-4: 32px; --s-5: 48px; --s-6: 64px;
+
+
+/* Tipografia */
+--fs-xs: 12px; --fs-sm: 14px; --fs-md: 16px; --fs-lg: 20px; --fs-xl: 28px; --fs-2xl: 36px;
+}
+
+
+
+body[data-theme="light"] {
+--bg: #f8fafc;
+--fg: #0f172a;
+--muted: #475569;
+}
+
+
+body {
+background: var(--bg);
+color: var(--fg);
+font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Arial, sans-serif;
+line-height: 1.6;
+}
+
+
+.container { width: min(1100px, 92%); margin: 0 auto; }
+.brand { font-size: var(--fs-xl); margin: 0; }
+
+
+.nav { display: flex; align-items: center; gap: var(--s-2); }
+.nav__link { color: var(--fg); text-decoration: none; padding: 6px 10px; border-radius: 8px; }
+.nav__link:hover { background: color-mix(in oklab, var(--fg) 16%, transparent); }
+
+
+.btn { border: 0; border-radius: 10px; padding: 8px 12px; cursor: pointer; background: var(--brand); color: #04121a; font-weight: 600; }
+.btn--sm { padding: 6px 10px; font-size: var(--fs-sm); }
+.btn--ghost { background: transparent; outline: 2px solid var(--brand); color: var(--fg); }
+.btn[disabled] { opacity: .6; cursor: not-allowed; }
+
+
+.input { width: 100%; padding: 10px 12px; border-radius: 10px; border: 1.5px solid color-mix(in oklab, var(--fg) 20%, transparent); background: transparent; color: var(--fg); }
+.input:focus { outline: 2px solid var(--accent); border-color: transparent; }
+.input--error { border-color: var(--danger); }
+
+
+.help { font-size: var(--fs-sm); color: var(--muted); }
+.error { color: #fee2e2; background: #7f1d1d; padding: 8px 10px; border-radius: 8px; }
+.success { color: #052e16; background: #bbf7d0; padding: 8px 10px; border-radius: 8px; }
+
+
+.site-header { border-bottom: 1px solid color-mix(in oklab, var(--fg) 14%, transparent); padding: var(--s-2) 0; position: sticky; top: 0; backdrop-filter: blur(6px); }
+.site-footer { border-top: 1px solid color-mix(in oklab, var(--fg) 14%, transparent); padding: var(--s-2) 0; margin-top: var(--s-4); }
+
+
+.card { border: 1px solid color-mix(in oklab, var(--fg) 14%, transparent); border-radius: 16px; padding: var(--s-2); }
+.grid { display: grid; gap: var(--s-2); }
+.grid--3 { grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+
+
+.section { padding: var(--s-4) 0; }
+h2 { font-size: var(--fs-2xl); margin: 0 0 var(--s-2); }

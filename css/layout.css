@@ -1,0 +1,7 @@
+main#app { min-height: 60vh; padding: var(--s-3) 0; }
+#back-to-top { position: fixed; right: 16px; bottom: 16px; }
+
+
+/* animação simples */
+.view-enter { opacity: 0; transform: translateY(6px); }
+.view-enter.view-enter-active { opacity: 1; transform: translateY(0); transition: opacity .22s ease, transform .22s ease; }

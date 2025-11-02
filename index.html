@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <title>Mundo Escolar – SPA</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="./css/reset.css">
+<link rel="stylesheet" href="./css/system.css">
+<link rel="stylesheet" href="./css/layout.css">
+</head>
+
+<body>
+<header class="site-header">
+<div class="container">
+<h1 class="brand">Mundo Escolar</h1>
+<nav class="nav" aria-label="Principal">
+<a class="nav__link" href="#/">Início</a>
+<a class="nav__link" href="#/projetos">Projetos</a>
+<a class="nav__link" href="#/contato">Contato</a>
+<button id="toggle-theme" class="btn btn--sm" aria-pressed="false">Tema</button>
+</nav>
+</div>
+</header>
+
+
+<main id="app" class="container" tabindex="-1"></main>
+
+
+<footer class="site-footer">
+<div class="container">
+<small>&copy; <span id="year"></span> Mundo Escolar. Todos os direitos reservados.</small>
+<button id="back-to-top" class="btn btn--sm" hidden>Topo</button>
+</div>
+</footer>
+
+<script defer src="./js/app.bundle.js"></script>
+
+
+</body>
+</html>
